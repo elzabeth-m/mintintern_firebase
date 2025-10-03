@@ -1,24 +1,24 @@
 {
   "files": {
-    "main.css": "/mintintern_firebase/static/css/main.24bbd2c6.css",
-    "main.js": "/mintintern_firebase/static/js/main.f0d00c52.js",
-    "static/js/977.8a30167c.chunk.js": "/mintintern_firebase/static/js/977.8a30167c.chunk.js",
-    "static/js/455.6cb462cb.chunk.js": "/mintintern_firebase/static/js/455.6cb462cb.chunk.js",
-    "static/media/bootstrap-icons.woff?": "/mintintern_firebase/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
-    "static/media/bootstrap-icons.woff2?": "/mintintern_firebase/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
-    "static/media/1755373786646-removebg-preview.png": "/mintintern_firebase/static/media/1755373786646-removebg-preview.b4393a79da9985831cff.png",
-    "static/media/Ministry_of_Innovation_and_Technology_(Ethiopia).png": "/mintintern_firebase/static/media/Ministry_of_Innovation_and_Technology_(Ethiopia).014de2e28b5beecd429a.png",
-    "static/media/tattt.png": "/mintintern_firebase/static/media/tattt.7767d6d32c4abf8cc441.png",
-    "static/media/browse.png": "/mintintern_firebase/static/media/browse.2dc9a956c4932720b936.png",
-    "static/media/ttask.png": "/mintintern_firebase/static/media/ttask.5ae71d16a2799293e14f.png",
-    "index.html": "/mintintern_firebase/index.html",
-    "main.24bbd2c6.css.map": "/mintintern_firebase/static/css/main.24bbd2c6.css.map",
-    "main.f0d00c52.js.map": "/mintintern_firebase/static/js/main.f0d00c52.js.map",
-    "977.8a30167c.chunk.js.map": "/mintintern_firebase/static/js/977.8a30167c.chunk.js.map",
-    "455.6cb462cb.chunk.js.map": "/mintintern_firebase/static/js/455.6cb462cb.chunk.js.map"
+    "main.css": "/mintintern_clean/static/css/main.5fa209c9.css",
+    "main.js": "/mintintern_clean/static/js/main.3803f2b3.js",
+    "static/js/977.8a30167c.chunk.js": "/mintintern_clean/static/js/977.8a30167c.chunk.js",
+    "static/js/455.6cb462cb.chunk.js": "/mintintern_clean/static/js/455.6cb462cb.chunk.js",
+    "static/media/bootstrap-icons.woff?": "/mintintern_clean/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/mintintern_clean/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/1755373786646-removebg-preview.png": "/mintintern_clean/static/media/1755373786646-removebg-preview.b4393a79da9985831cff.png",
+    "static/media/Ministry_of_Innovation_and_Technology_(Ethiopia).png": "/mintintern_clean/static/media/Ministry_of_Innovation_and_Technology_(Ethiopia).014de2e28b5beecd429a.png",
+    "static/media/tattt.png": "/mintintern_clean/static/media/tattt.7767d6d32c4abf8cc441.png",
+    "static/media/browse.png": "/mintintern_clean/static/media/browse.2dc9a956c4932720b936.png",
+    "static/media/ttask.png": "/mintintern_clean/static/media/ttask.5ae71d16a2799293e14f.png",
+    "index.html": "/mintintern_clean/index.html",
+    "main.5fa209c9.css.map": "/mintintern_clean/static/css/main.5fa209c9.css.map",
+    "main.3803f2b3.js.map": "/mintintern_clean/static/js/main.3803f2b3.js.map",
+    "977.8a30167c.chunk.js.map": "/mintintern_clean/static/js/977.8a30167c.chunk.js.map",
+    "455.6cb462cb.chunk.js.map": "/mintintern_clean/static/js/455.6cb462cb.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.24bbd2c6.css",
-    "static/js/main.f0d00c52.js"
+    "static/css/main.5fa209c9.css",
+    "static/js/main.3803f2b3.js"
   ]
 }
